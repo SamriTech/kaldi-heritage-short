@@ -1,0 +1,24 @@
+PROJECT : The Discovery of Coffee: Kaldi of Kaffa
+LANGUAGE: am-ET
+STYLE   : Warm cinematic painterly realism, Ethiopian highlands at golden hour, soft morni…
+TTS     : Calm, warm, unhurried Ethiopian storyteller voice
+
+#        Mode         Dur   Seed  Narration (am)                                     Subtitle (en)
+──────────────────────────────────────────────────────────────────────────────────────────────────
+shot_01  kenburns     8.0   1001  በደቡብ ምዕራብ ኢትዮጵያ፣ በካፋ አረንጓዴ ተራሮች መካከል፣ አንድ ታሪክ ተ…   In southwestern Ethiopia, amid the green | hills of Kaffa, a story began.
+shot_02  kenburns     7.0   1002  ካልዲ የተባለ ወጣት እረኛ፣ በየማለዳው ፍየሎቹን እየነዳ ወደ ጫካው ይወጣ …   Every morning, a young herder named Kaldi | led his goats toward the forest.
+shot_03  wan          7.0   1003  አንድ ቀን ግን፣ ፍየሎቹ ከወትሮው በተለየ ሁኔታ በደስታ ሲዘሉና ሲጨፍሩ ተ…   One day, he saw his goats leaping | and dancing with unusual energy.
+shot_04  kenburns     7.0   1004  ፍየሎቹ ሲበሉት የነበረው ቀይ ፍሬ ከአንድ የዱር ቁጥቋጦ ላይ ነበር።        They had been eating bright red berries | from a wild forest shrub.
+shot_05  kenburns     7.0   1005  ካልዲም በጉጉት ጥቂት ፍሬዎችን ቀንጥሶ ቀመሰው።                     Out of curiosity, Kaldi picked | a few berries and tasted them.
+shot_06  kenburns     7.0   1006  ወዲያውኑ ድካሙ ጠፍቶ አዲስ ብርታትና ንቃት ተሰማው።                  At once his fatigue vanished, | replaced by sudden strength and alertness.
+shot_07  kenburns     8.0   1007  ይህን ድንቅ ፍሬ ይዞ በአቅራቢያው ወደሚገኘው አካባቢ በመሄድ ለአባቶች አሳ…   Carrying the wondrous branch, he ran | to show the elders at a nearby place.
+shot_08  wan          8.0   1008  እነሱም ፍሬውን ቆልተውና ፈጭተው በሙቅ ውሃ ሲያፈሉት፣ መልካም መዓዛ አካባ…   Roasted, ground, and brewed in hot water, | a rich aroma filled the air.
+shot_09  wan          8.0   1009  ከዚያ ቀን ጀምሮ ቡና የፍቅር፣ የወዳጅነትና የአንድነት መገለጫ ሆነ።        From that day on, coffee became a symbol | of love, friendship, and unity.
+shot_10  kenburns     8.0   1010  ከካፋ ጫካዎች የተነሳው የቡና ታሪክ፣ ዛሬ የመላውን ዓለም ማለዳ ያደምቃል።    Born in the forests of Kaffa, coffee | now brightens mornings across the world.
+
+TOTAL SHOTS    : 10
+TOTAL DURATION : 75.0s
+END CARD       : 3.0s
+GRAND TOTAL    : 78.0s
+
+✓ Script check passed

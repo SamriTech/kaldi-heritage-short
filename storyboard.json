@@ -1,0 +1,137 @@
+{
+  "project": {
+    "title": "The Discovery of Coffee: Kaldi of Kaffa",
+    "language": "am-ET",
+    "subtitle_language": "en",
+    "style_block": "Warm cinematic painterly realism, Ethiopian highlands at golden hour, soft morning mist, rich earth tones, lush emerald hills, film grain, 35mm lens, centered subject",
+    "character_block": "Kaldi, a young Ethiopian highland herder in his late teens with curly dark hair, warm brown skin, wearing a handwoven off-white cotton tunic (shemma) and carrying a wooden staff",
+    "tts_style": "Calm, warm, unhurried Ethiopian storyteller voice",
+    "end_card_text": "Made with AI • Story of Kaldi, Kaffa, Ethiopia",
+    "end_card_duration_sec": 3.0
+  },
+  "music": {
+    "caption": "Gentle acoustic Ethiopian highlands underscore, warm krar plucking, soft breathy washint flute, subtle ambient strings, calm, nostalgic, emotional, instrumental only, no vocals",
+    "bpm": 76,
+    "key": "G minor",
+    "duration_sec": 80,
+    "seed": 4201
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_sec": 8.0,
+      "reason": "Establish the misty Kaffa highlands setting at dawn.",
+      "image_prompt": "Extreme wide shot of misty emerald green mountains and ancient wild forest in Kaffa Ethiopia at dawn, soft golden light rays breaking through trees",
+      "motion_prompt": "Slow gentle aerial drift forward over the misty forest canopy, morning fog drifting softly",
+      "video_mode": "kenburns",
+      "seed": 1001,
+      "include_character": false,
+      "narration_am": "በደቡብ ምዕራብ ኢትዮጵያ፣ በካፋ አረንጓዴ ተራሮች መካከል፣ አንድ ታሪክ ተጀመረ።",
+      "subtitle_en": "In southwestern Ethiopia, amid the green\nhills of Kaffa, a story began."
+    },
+    {
+      "id": "shot_02",
+      "duration_sec": 7.0,
+      "reason": "Introduce protagonist Kaldi and his daily routine herding goats.",
+      "image_prompt": "Wide shot of Kaldi, a young Ethiopian highland herder in his late teens wearing a handwoven off-white cotton shemma tunic and carrying a wooden staff, guiding goats along a misty mountain trail",
+      "motion_prompt": "Kaldi walks slowly along the grassy ridge while goats graze beside him, gentle tracking pan",
+      "video_mode": "kenburns",
+      "seed": 1002,
+      "narration_am": "ካልዲ የተባለ ወጣት እረኛ፣ በየማለዳው ፍየሎቹን እየነዳ ወደ ጫካው ይወጣ ነበር።",
+      "subtitle_en": "Every morning, a young herder named Kaldi\nled his goats toward the forest."
+    },
+    {
+      "id": "shot_03",
+      "duration_sec": 7.0,
+      "reason": "Inciting incident: the goats behave unusually after eating the berries.",
+      "image_prompt": "No people, medium shot of Ethiopian mountain goats standing eagerly on hind legs eating bright red coffee cherries off a wild green shrub in a sunlit forest",
+      "motion_prompt": "Goats hop playfully near the green bush as leaves rustle, slow camera push-in",
+      "video_mode": "wan",
+      "seed": 1003,
+      "include_character": false,
+      "narration_am": "አንድ ቀን ግን፣ ፍየሎቹ ከወትሮው በተለየ ሁኔታ በደስታ ሲዘሉና ሲጨፍሩ ተመለከተ።",
+      "subtitle_en": "One day, he saw his goats leaping\nand dancing with unusual energy."
+    },
+    {
+      "id": "shot_04",
+      "duration_sec": 7.0,
+      "reason": "Visual reveal of the wild red coffee cherries.",
+      "image_prompt": "Close-up shot of glossy bright red coffee cherries clustered on a wild dark green branch in dappled forest sunlight, shallow depth of field",
+      "motion_prompt": "Gentle breeze moves the green leaves and red coffee berries, soft camera push-in",
+      "video_mode": "kenburns",
+      "seed": 1004,
+      "include_character": false,
+      "narration_am": "ፍየሎቹ ሲበሉት የነበረው ቀይ ፍሬ ከአንድ የዱር ቁጥቋጦ ላይ ነበር።",
+      "subtitle_en": "They had been eating bright red berries\nfrom a wild forest shrub."
+    },
+    {
+      "id": "shot_05",
+      "duration_sec": 7.0,
+      "reason": "Show Kaldi's curiosity as he inspects and tastes the berries.",
+      "image_prompt": "Medium close-up of Kaldi, young Ethiopian herder in white cotton shemma, holding bright red coffee cherries in his palm, looking down with curiosity",
+      "motion_prompt": "Kaldi slowly raises his hand to look closely at the red berries, subtle movement, locked camera",
+      "video_mode": "kenburns",
+      "seed": 1005,
+      "narration_am": "ካልዲም በጉጉት ጥቂት ፍሬዎችን ቀንጥሶ ቀመሰው።",
+      "subtitle_en": "Out of curiosity, Kaldi picked\na few berries and tasted them."
+    },
+    {
+      "id": "shot_06",
+      "duration_sec": 7.0,
+      "reason": "Emotional turning point: Kaldi feels awakened and energized.",
+      "image_prompt": "Medium shot of Kaldi smiling, eyes wide awake and energized, warm golden sunbeam illuminating his face on the misty green hillside",
+      "motion_prompt": "Warm sunbeams shift across Kaldi's face as he smiles wide awake, slow camera push-in",
+      "video_mode": "kenburns",
+      "seed": 1006,
+      "narration_am": "ወዲያውኑ ድካሙ ጠፍቶ አዲስ ብርታትና ንቃት ተሰማው።",
+      "subtitle_en": "At once his fatigue vanished,\nreplaced by sudden strength and alertness."
+    },
+    {
+      "id": "shot_07",
+      "duration_sec": 8.0,
+      "reason": "Transition from individual discovery to sharing with community elders.",
+      "image_prompt": "Wide shot of Kaldi carrying a branch of red coffee cherries toward a wise Ethiopian elder standing outside an ancient stone compound",
+      "motion_prompt": "Kaldi walks forward holding the branch toward the elder, gentle slow pan",
+      "video_mode": "kenburns",
+      "seed": 1007,
+      "narration_am": "ይህን ድንቅ ፍሬ ይዞ በአቅራቢያው ወደሚገኘው አካባቢ በመሄድ ለአባቶች አሳየ።",
+      "subtitle_en": "Carrying the wondrous branch, he ran\nto show the elders at a nearby place."
+    },
+    {
+      "id": "shot_08",
+      "duration_sec": 8.0,
+      "reason": "Sensory transformation: roasting the beans creates the iconic aroma.",
+      "image_prompt": "Close-up of weathered Ethiopian elder hands roasting coffee beans on a traditional clay mitad pan over glowing embers, fragrant white smoke rising",
+      "motion_prompt": "Wisps of aromatic white smoke curl slowly upward from the roasting coffee beans, embers glow gently",
+      "video_mode": "wan",
+      "seed": 1008,
+      "include_character": false,
+      "narration_am": "እነሱም ፍሬውን ቆልተውና ፈጭተው በሙቅ ውሃ ሲያፈሉት፣ መልካም መዓዛ አካባቢውን ሞላው።",
+      "subtitle_en": "Roasted, ground, and brewed in hot water,\na rich aroma filled the air."
+    },
+    {
+      "id": "shot_09",
+      "duration_sec": 8.0,
+      "reason": "Connect Kaldi's discovery to the Ethiopian coffee ceremony tradition.",
+      "image_prompt": "Traditional Ethiopian coffee ceremony outdoors on fresh green grass, a black clay jebena pouring dark coffee into small white finjal cups while smiling Ethiopian elders and neighbors sit together drinking coffee",
+      "motion_prompt": "Hot dark coffee pours smoothly from the clay jebena into the small finjal cup as steam rises",
+      "video_mode": "wan",
+      "seed": 1009,
+      "include_character": false,
+      "narration_am": "ከዚያ ቀን ጀምሮ ቡና የፍቅር፣ የወዳጅነትና የአንድነት መገለጫ ሆነ።",
+      "subtitle_en": "From that day on, coffee became a symbol\nof love, friendship, and unity."
+    },
+    {
+      "id": "shot_10",
+      "duration_sec": 8.0,
+      "reason": "Closing image linking Kaffa's hills to the entire world.",
+      "image_prompt": "Wide shot of a steaming finjal cup of coffee in the foreground overlooking the lush Kaffa hills glowing in warm sunset light",
+      "motion_prompt": "Delicate steam rises slowly from the coffee cup against the glowing highland sunset, slow pull-back",
+      "video_mode": "kenburns",
+      "seed": 1010,
+      "include_character": false,
+      "narration_am": "ከካፋ ጫካዎች የተነሳው የቡና ታሪክ፣ ዛሬ የመላውን ዓለም ማለዳ ያደምቃል።",
+      "subtitle_en": "Born in the forests of Kaffa, coffee\nnow brightens mornings across the world."
+    }
+  ]
+}
